@@ -2,48 +2,69 @@
 
 ## Overview
 
-This repository documents the setup process and initial environment preparation for the 100Hires portfolio project.
+This repository documents the initial setup process for the 100Hires portfolio project.
 
-## Tools Used
+The goal of this stage was to prepare the development environment, connect the required tools, create a public repository, and establish a structured workflow for future project work.
 
-* Cursor IDE
-* GitHub
+---
+
+## Environment Setup
+
+### Tools
+
+- Cursor IDE
+- GitHub
+
+### Configuration
+
+- Installed and configured Cursor IDE
+- Created and configured GitHub account
+- Connected GitHub with the development environment
+- Created a public repository
+- Configured repository structure and documentation
+
+---
 
 ## Completed Tasks
 
 1. Installed and configured Cursor IDE.
-2. Created and configured a GitHub account.
-3. Connected GitHub with the development environment.
-4. Created a public GitHub repository.
+2. Set up GitHub account and repository access.
+3. Connected GitHub workflow with the development environment.
+4. Created a public repository for project work.
 5. Created and maintained project documentation using README.md.
-6. Explored the Cursor environment and became familiar with its workflow and features.
+6. Reviewed key features and navigation of the development environment.
+7. Established a foundation for future portfolio projects.
 
-## Challenges and Solutions
+---
 
-The primary challenge was adapting to a new development environment and understanding an unfamiliar interface. I approached this by exploring the available functionality, reviewing documentation, and testing different workflows until I developed a clear understanding of how the platform is organized.
+## Workflow Approach
 
-Breaking the task into smaller steps allowed me to troubleshoot issues efficiently and continue making progress without getting blocked by individual problems.
+During the setup process I focused on:
 
-## Skills Demonstrated
+- Understanding repository organization
+- Version control fundamentals
+- Documentation practices
+- Development environment navigation
+- Structured project preparation
 
-* Independent learning
-* Problem solving
-* Research and troubleshooting
-* Technical documentation
-* GitHub repository management
-* Adaptability to new tools and workflows
-* Attention to detail
+The objective was not only to complete the setup but also to create a repeatable workflow that can be used for future projects.
 
-## What I Learned
+---
 
-Through this task I learned how to:
+## Key Takeaways
 
-* Create and manage a public GitHub repository
-* Document work using Markdown and README files
-* Navigate and configure a modern development environment
-* Approach unfamiliar tools systematically
-* Research solutions and apply them effectively
+Through this setup process I gained practical experience with:
+
+- Repository creation and management
+- Project documentation
+- Development environment configuration
+- GitHub workflow fundamentals
+- Organizing project structure for future development
+
+---
 
 ## Status
 
-Initial setup completed successfully.
+Environment setup completed successfully.
+
+Repository is ready for future portfolio project development.
